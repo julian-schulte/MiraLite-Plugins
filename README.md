@@ -27,17 +27,33 @@ MiraLite's **Widget Library** fetches [`registry.json`](registry.json) directly 
 | **Swiss Editorial** | `swiss-editorial` | Light | Daylight warm paper, deep ink, architectural top rules, vermilion thin rails |
 | **Cobalt Glass** | `cobalt-glass` | Dark | Midnight sapphire HUD, floating blue cards, electric sky-cyan smooth bars |
 
+## AI Agent Skill: Creating Custom Themes
+
+Want to build your own MiraLite display theme with an AI assistant (Antigravity, Claude Code, Codex, Cursor, etc.)? Load the bundled Agent Skill:
+
+- **Skill:** [`skills/miralite-theme-creator/SKILL.md`](skills/miralite-theme-creator/SKILL.md)
+- **Validator:** [`skills/miralite-theme-creator/scripts/validate_theme.py`](skills/miralite-theme-creator/scripts/validate_theme.py)
+
+Copy `skills/miralite-theme-creator/` into your agent's skills directory (e.g. `~/.gemini/config/skills/` or `~/.claude/skills/`), or simply tell your AI assistant to read `skills/miralite-theme-creator/SKILL.md` before designing a theme.
+
 ## Repository Structure
 
 ```text
 MiraLite-Plugins/
-├── registry.json                      # Master catalog loaded by MiraLite
-└── plugins/
-    └── <plugin-id>/
-        ├── manifest.json              # Plugin metadata & file list
-        ├── icon.png                   # 128×128 PNG icon
-        ├── screenshots/               # Gallery PNG screenshots (1280×480 / 480×1280)
-        └── ...                        # Optional companion files (e.g. Lua addons, assets)
+├── registry.json                      # Master widget/plugin catalog loaded by MiraLite
+├── themes.json                        # Master display theme catalog loaded by MiraLite
+├── skills/
+│   └── miralite-theme-creator/        # Agent Skill + WCAG/schema validator for theme authors
+├── plugins/
+│   └── <plugin-id>/
+│       ├── manifest.json              # Plugin metadata & file list
+│       ├── icon.png                   # 128×128 PNG icon
+│       ├── screenshots/               # Gallery PNG screenshots (1280×480 / 480×1280)
+│       └── ...                        # Optional companion files (e.g. Lua addons, assets)
+└── themes/
+    └── <theme-id>/
+        ├── theme.json                 # Theme metadata & style tokens
+        └── preview.png                # 1280×480 rendered preview
 ```
 
 ## Contributing a Widget
