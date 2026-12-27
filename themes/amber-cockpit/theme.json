@@ -1,0 +1,89 @@
+{
+  "id": "amber-cockpit",
+  "name": "Amber Cockpit",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Zero-blue-light avionics telemetry in warm amber phosphor on matte charcoal with machined double bezels.",
+  "i18n": {
+    "de": {
+      "name": "Amber Cockpit",
+      "description": "Blaulichtfreie Avionik-Telemetrie in warmem Bernstein-Phosphor auf mattem Anthrazit mit Doppelrahmen."
+    }
+  },
+  "preview": "themes/amber-cockpit/preview.png",
+  "theme_file": "themes/amber-cockpit/theme.json",
+  "style": {
+    "void_bg": [
+      10,
+      8,
+      6
+    ],
+    "panel_bg": [
+      20,
+      16,
+      12,
+      238
+    ],
+    "grid_line": [
+      52,
+      39,
+      25
+    ],
+    "tick_mark": [
+      128,
+      92,
+      46
+    ],
+    "seg_off": [
+      34,
+      26,
+      18
+    ],
+    "trace_bg": [
+      14,
+      11,
+      8
+    ],
+    "text_primary": [
+      255,
+      243,
+      220
+    ],
+    "text_secondary": [
+      198,
+      166,
+      124
+    ],
+    "text_muted": [
+      134,
+      108,
+      76
+    ],
+    "accent": [
+      255,
+      159,
+      28
+    ],
+    "accent_secondary": [
+      255,
+      209,
+      102
+    ],
+    "warning": [
+      255,
+      107,
+      53
+    ],
+    "danger": [
+      230,
+      57,
+      70
+    ],
+    "frame_style": "double_bezel",
+    "bar_style": "segmented",
+    "indicator_style": "pill_bar",
+    "corner_radius": 2.0,
+    "cell_gap": 4.0
+  }
+}

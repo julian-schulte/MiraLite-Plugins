@@ -1,0 +1,89 @@
+{
+  "id": "swiss-editorial",
+  "name": "Swiss Editorial",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "light",
+  "description": "High-contrast daylight theme inspired by Swiss typography and Braun desk clocks — warm paper, deep ink and vermilion rails.",
+  "i18n": {
+    "de": {
+      "name": "Swiss Editorial (Hell)",
+      "description": "Kontrastreiches Tageslicht-Theme inspiriert von Schweizer Typografie & Braun-Uhren — warmes Papier, tiefe Tinte und Zinnoberrot."
+    }
+  },
+  "preview": "themes/swiss-editorial/preview.png",
+  "theme_file": "themes/swiss-editorial/theme.json",
+  "style": {
+    "void_bg": [
+      243,
+      242,
+      238
+    ],
+    "panel_bg": [
+      255,
+      255,
+      255,
+      250
+    ],
+    "grid_line": [
+      206,
+      202,
+      192
+    ],
+    "tick_mark": [
+      32,
+      32,
+      30
+    ],
+    "seg_off": [
+      224,
+      221,
+      214
+    ],
+    "trace_bg": [
+      246,
+      245,
+      241
+    ],
+    "text_primary": [
+      20,
+      20,
+      19
+    ],
+    "text_secondary": [
+      82,
+      80,
+      74
+    ],
+    "text_muted": [
+      124,
+      120,
+      112
+    ],
+    "accent": [
+      224,
+      68,
+      31
+    ],
+    "accent_secondary": [
+      37,
+      99,
+      158
+    ],
+    "warning": [
+      210,
+      125,
+      0
+    ],
+    "danger": [
+      198,
+      36,
+      36
+    ],
+    "frame_style": "brutalist_rule",
+    "bar_style": "thin_rail",
+    "indicator_style": "square_led",
+    "corner_radius": 0.0,
+    "cell_gap": 0.0
+  }
+}

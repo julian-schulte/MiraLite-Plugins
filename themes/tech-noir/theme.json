@@ -1,0 +1,89 @@
+{
+  "id": "tech-noir",
+  "name": "Tech Noir",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Obsidian OLED instrument aesthetic with 1px corner reticles, segmented LED meters and cold phosphor mint telemetry.",
+  "i18n": {
+    "de": {
+      "name": "Tech Noir",
+      "description": "Obsidian-OLED-Instrumenten-Look mit 1px-Haarlinien, Eckmarken, segmentierten LED-Balken und Phosphor-Mint-Akzent."
+    }
+  },
+  "preview": "themes/tech-noir/preview.png",
+  "theme_file": "themes/tech-noir/theme.json",
+  "style": {
+    "void_bg": [
+      6,
+      7,
+      9
+    ],
+    "panel_bg": [
+      13,
+      15,
+      18,
+      224
+    ],
+    "grid_line": [
+      31,
+      36,
+      44
+    ],
+    "tick_mark": [
+      66,
+      76,
+      90
+    ],
+    "seg_off": [
+      23,
+      27,
+      34
+    ],
+    "trace_bg": [
+      10,
+      12,
+      15
+    ],
+    "text_primary": [
+      242,
+      244,
+      247
+    ],
+    "text_secondary": [
+      148,
+      158,
+      172
+    ],
+    "text_muted": [
+      96,
+      106,
+      120
+    ],
+    "accent": [
+      46,
+      230,
+      166
+    ],
+    "accent_secondary": [
+      186,
+      212,
+      232
+    ],
+    "warning": [
+      242,
+      169,
+      59
+    ],
+    "danger": [
+      240,
+      72,
+      72
+    ],
+    "frame_style": "reticle_hairline",
+    "bar_style": "segmented",
+    "indicator_style": "square_led",
+    "corner_radius": 0.0,
+    "cell_gap": 0.0
+  }
+}

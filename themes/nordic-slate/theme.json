@@ -1,0 +1,89 @@
+{
+  "id": "nordic-slate",
+  "name": "Nordic Slate",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Calm Scandinavian slate cards with rounded geometry, smooth progress bars and frost-cyan accents for all-day focus.",
+  "i18n": {
+    "de": {
+      "name": "Nordic Slate",
+      "description": "Ruhige skandinavische Schiefer-Karten mit abgerundeten Ecken, glatten Balken und Frost-Cyan für entspanntes Arbeiten."
+    }
+  },
+  "preview": "themes/nordic-slate/preview.png",
+  "theme_file": "themes/nordic-slate/theme.json",
+  "style": {
+    "void_bg": [
+      20,
+      24,
+      32
+    ],
+    "panel_bg": [
+      30,
+      36,
+      48,
+      245
+    ],
+    "grid_line": [
+      47,
+      56,
+      74
+    ],
+    "tick_mark": [
+      76,
+      89,
+      114
+    ],
+    "seg_off": [
+      40,
+      48,
+      64
+    ],
+    "trace_bg": [
+      24,
+      29,
+      39
+    ],
+    "text_primary": [
+      236,
+      239,
+      244
+    ],
+    "text_secondary": [
+      158,
+      170,
+      190
+    ],
+    "text_muted": [
+      110,
+      123,
+      146
+    ],
+    "accent": [
+      136,
+      192,
+      208
+    ],
+    "accent_secondary": [
+      129,
+      161,
+      193
+    ],
+    "warning": [
+      235,
+      203,
+      139
+    ],
+    "danger": [
+      191,
+      97,
+      106
+    ],
+    "frame_style": "soft_card",
+    "bar_style": "smooth_solid",
+    "indicator_style": "round_dot",
+    "corner_radius": 10.0,
+    "cell_gap": 8.0
+  }
+}

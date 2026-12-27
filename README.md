@@ -16,6 +16,17 @@ MiraLite's **Widget Library** fetches [`registry.json`](registry.json) directly 
 | **Now Playing** | `now-playing` | `media` | Built-in | Current track title, artist & playback state from Windows SMTC or macOS. |
 | **Image / GIF** | `image-gif` | `media` | Built-in | Display static artwork, photos, or animated GIFs inside any grid slot. |
 
+
+## Available Display Themes (`themes.json`)
+
+| Theme | ID | Mode | Style |
+|-------|----|------|-------|
+| **Tech Noir** | `tech-noir` | Dark | Obsidian OLED, 1px corner reticles, segmented LED meters, phosphor mint |
+| **Nordic Slate** | `nordic-slate` | Dark | Floating rounded Scandinavian slate cards, smooth bars, frost cyan |
+| **Amber Cockpit** | `amber-cockpit` | Dark | Zero-blue-light warm avionics amber, double bezels, vertical pill bars |
+| **Swiss Editorial** | `swiss-editorial` | Light | Daylight warm paper, deep ink, architectural top rules, vermilion thin rails |
+| **Cobalt Glass** | `cobalt-glass` | Dark | Midnight sapphire HUD, floating blue cards, electric sky-cyan smooth bars |
+
 ## Repository Structure
 
 ```text

@@ -1,0 +1,89 @@
+{
+  "id": "cobalt-glass",
+  "name": "Cobalt Glass",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Deep midnight sapphire aerospace HUD with floating slate-blue cards, pill indicators and electric sky-cyan readouts.",
+  "i18n": {
+    "de": {
+      "name": "Cobalt Glass",
+      "description": "Tiefes Mitternachts-Saphir-HUD mit schwebenden blauen Karten, Pill-Indikatoren und elektrischem Cyan."
+    }
+  },
+  "preview": "themes/cobalt-glass/preview.png",
+  "theme_file": "themes/cobalt-glass/theme.json",
+  "style": {
+    "void_bg": [
+      7,
+      11,
+      20
+    ],
+    "panel_bg": [
+      15,
+      23,
+      42,
+      242
+    ],
+    "grid_line": [
+      32,
+      48,
+      78
+    ],
+    "tick_mark": [
+      68,
+      104,
+      162
+    ],
+    "seg_off": [
+      24,
+      36,
+      60
+    ],
+    "trace_bg": [
+      10,
+      16,
+      30
+    ],
+    "text_primary": [
+      241,
+      245,
+      249
+    ],
+    "text_secondary": [
+      148,
+      163,
+      184
+    ],
+    "text_muted": [
+      100,
+      116,
+      139
+    ],
+    "accent": [
+      56,
+      189,
+      248
+    ],
+    "accent_secondary": [
+      129,
+      140,
+      248
+    ],
+    "warning": [
+      251,
+      191,
+      36
+    ],
+    "danger": [
+      251,
+      113,
+      133
+    ],
+    "frame_style": "soft_card",
+    "bar_style": "smooth_solid",
+    "indicator_style": "pill_bar",
+    "corner_radius": 8.0,
+    "cell_gap": 6.0
+  }
+}

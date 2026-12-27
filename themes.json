@@ -1,0 +1,452 @@
+{
+  "schema_version": 1,
+  "repository": "https://github.com/julian-schulte/MiraLite-Plugins",
+  "raw_base_url": "https://raw.githubusercontent.com/julian-schulte/MiraLite-Plugins/main/",
+  "themes": [
+    {
+      "id": "tech-noir",
+      "name": "Tech Noir",
+      "author": "MiraLite",
+      "version": "1.0.0",
+      "mode": "dark",
+      "description": "Obsidian OLED instrument aesthetic with 1px corner reticles, segmented LED meters and cold phosphor mint telemetry.",
+      "i18n": {
+        "de": {
+          "name": "Tech Noir",
+          "description": "Obsidian-OLED-Instrumenten-Look mit 1px-Haarlinien, Eckmarken, segmentierten LED-Balken und Phosphor-Mint-Akzent."
+        }
+      },
+      "preview": "themes/tech-noir/preview.png",
+      "theme_file": "themes/tech-noir/theme.json",
+      "style": {
+        "void_bg": [
+          6,
+          7,
+          9
+        ],
+        "panel_bg": [
+          13,
+          15,
+          18,
+          224
+        ],
+        "grid_line": [
+          31,
+          36,
+          44
+        ],
+        "tick_mark": [
+          66,
+          76,
+          90
+        ],
+        "seg_off": [
+          23,
+          27,
+          34
+        ],
+        "trace_bg": [
+          10,
+          12,
+          15
+        ],
+        "text_primary": [
+          242,
+          244,
+          247
+        ],
+        "text_secondary": [
+          148,
+          158,
+          172
+        ],
+        "text_muted": [
+          96,
+          106,
+          120
+        ],
+        "accent": [
+          46,
+          230,
+          166
+        ],
+        "accent_secondary": [
+          186,
+          212,
+          232
+        ],
+        "warning": [
+          242,
+          169,
+          59
+        ],
+        "danger": [
+          240,
+          72,
+          72
+        ],
+        "frame_style": "reticle_hairline",
+        "bar_style": "segmented",
+        "indicator_style": "square_led",
+        "corner_radius": 0.0,
+        "cell_gap": 0.0
+      }
+    },
+    {
+      "id": "nordic-slate",
+      "name": "Nordic Slate",
+      "author": "MiraLite",
+      "version": "1.0.0",
+      "mode": "dark",
+      "description": "Calm Scandinavian slate cards with rounded geometry, smooth progress bars and frost-cyan accents for all-day focus.",
+      "i18n": {
+        "de": {
+          "name": "Nordic Slate",
+          "description": "Ruhige skandinavische Schiefer-Karten mit abgerundeten Ecken, glatten Balken und Frost-Cyan für entspanntes Arbeiten."
+        }
+      },
+      "preview": "themes/nordic-slate/preview.png",
+      "theme_file": "themes/nordic-slate/theme.json",
+      "style": {
+        "void_bg": [
+          20,
+          24,
+          32
+        ],
+        "panel_bg": [
+          30,
+          36,
+          48,
+          245
+        ],
+        "grid_line": [
+          47,
+          56,
+          74
+        ],
+        "tick_mark": [
+          76,
+          89,
+          114
+        ],
+        "seg_off": [
+          40,
+          48,
+          64
+        ],
+        "trace_bg": [
+          24,
+          29,
+          39
+        ],
+        "text_primary": [
+          236,
+          239,
+          244
+        ],
+        "text_secondary": [
+          158,
+          170,
+          190
+        ],
+        "text_muted": [
+          110,
+          123,
+          146
+        ],
+        "accent": [
+          136,
+          192,
+          208
+        ],
+        "accent_secondary": [
+          129,
+          161,
+          193
+        ],
+        "warning": [
+          235,
+          203,
+          139
+        ],
+        "danger": [
+          191,
+          97,
+          106
+        ],
+        "frame_style": "soft_card",
+        "bar_style": "smooth_solid",
+        "indicator_style": "round_dot",
+        "corner_radius": 10.0,
+        "cell_gap": 8.0
+      }
+    },
+    {
+      "id": "amber-cockpit",
+      "name": "Amber Cockpit",
+      "author": "MiraLite",
+      "version": "1.0.0",
+      "mode": "dark",
+      "description": "Zero-blue-light avionics telemetry in warm amber phosphor on matte charcoal with machined double bezels.",
+      "i18n": {
+        "de": {
+          "name": "Amber Cockpit",
+          "description": "Blaulichtfreie Avionik-Telemetrie in warmem Bernstein-Phosphor auf mattem Anthrazit mit Doppelrahmen."
+        }
+      },
+      "preview": "themes/amber-cockpit/preview.png",
+      "theme_file": "themes/amber-cockpit/theme.json",
+      "style": {
+        "void_bg": [
+          10,
+          8,
+          6
+        ],
+        "panel_bg": [
+          20,
+          16,
+          12,
+          238
+        ],
+        "grid_line": [
+          52,
+          39,
+          25
+        ],
+        "tick_mark": [
+          128,
+          92,
+          46
+        ],
+        "seg_off": [
+          34,
+          26,
+          18
+        ],
+        "trace_bg": [
+          14,
+          11,
+          8
+        ],
+        "text_primary": [
+          255,
+          243,
+          220
+        ],
+        "text_secondary": [
+          198,
+          166,
+          124
+        ],
+        "text_muted": [
+          134,
+          108,
+          76
+        ],
+        "accent": [
+          255,
+          159,
+          28
+        ],
+        "accent_secondary": [
+          255,
+          209,
+          102
+        ],
+        "warning": [
+          255,
+          107,
+          53
+        ],
+        "danger": [
+          230,
+          57,
+          70
+        ],
+        "frame_style": "double_bezel",
+        "bar_style": "segmented",
+        "indicator_style": "pill_bar",
+        "corner_radius": 2.0,
+        "cell_gap": 4.0
+      }
+    },
+    {
+      "id": "swiss-editorial",
+      "name": "Swiss Editorial",
+      "author": "MiraLite",
+      "version": "1.0.0",
+      "mode": "light",
+      "description": "High-contrast daylight theme inspired by Swiss typography and Braun desk clocks — warm paper, deep ink and vermilion rails.",
+      "i18n": {
+        "de": {
+          "name": "Swiss Editorial (Hell)",
+          "description": "Kontrastreiches Tageslicht-Theme inspiriert von Schweizer Typografie & Braun-Uhren — warmes Papier, tiefe Tinte und Zinnoberrot."
+        }
+      },
+      "preview": "themes/swiss-editorial/preview.png",
+      "theme_file": "themes/swiss-editorial/theme.json",
+      "style": {
+        "void_bg": [
+          243,
+          242,
+          238
+        ],
+        "panel_bg": [
+          255,
+          255,
+          255,
+          250
+        ],
+        "grid_line": [
+          206,
+          202,
+          192
+        ],
+        "tick_mark": [
+          32,
+          32,
+          30
+        ],
+        "seg_off": [
+          224,
+          221,
+          214
+        ],
+        "trace_bg": [
+          246,
+          245,
+          241
+        ],
+        "text_primary": [
+          20,
+          20,
+          19
+        ],
+        "text_secondary": [
+          82,
+          80,
+          74
+        ],
+        "text_muted": [
+          124,
+          120,
+          112
+        ],
+        "accent": [
+          224,
+          68,
+          31
+        ],
+        "accent_secondary": [
+          37,
+          99,
+          158
+        ],
+        "warning": [
+          210,
+          125,
+          0
+        ],
+        "danger": [
+          198,
+          36,
+          36
+        ],
+        "frame_style": "brutalist_rule",
+        "bar_style": "thin_rail",
+        "indicator_style": "square_led",
+        "corner_radius": 0.0,
+        "cell_gap": 0.0
+      }
+    },
+    {
+      "id": "cobalt-glass",
+      "name": "Cobalt Glass",
+      "author": "MiraLite",
+      "version": "1.0.0",
+      "mode": "dark",
+      "description": "Deep midnight sapphire aerospace HUD with floating slate-blue cards, pill indicators and electric sky-cyan readouts.",
+      "i18n": {
+        "de": {
+          "name": "Cobalt Glass",
+          "description": "Tiefes Mitternachts-Saphir-HUD mit schwebenden blauen Karten, Pill-Indikatoren und elektrischem Cyan."
+        }
+      },
+      "preview": "themes/cobalt-glass/preview.png",
+      "theme_file": "themes/cobalt-glass/theme.json",
+      "style": {
+        "void_bg": [
+          7,
+          11,
+          20
+        ],
+        "panel_bg": [
+          15,
+          23,
+          42,
+          242
+        ],
+        "grid_line": [
+          32,
+          48,
+          78
+        ],
+        "tick_mark": [
+          68,
+          104,
+          162
+        ],
+        "seg_off": [
+          24,
+          36,
+          60
+        ],
+        "trace_bg": [
+          10,
+          16,
+          30
+        ],
+        "text_primary": [
+          241,
+          245,
+          249
+        ],
+        "text_secondary": [
+          148,
+          163,
+          184
+        ],
+        "text_muted": [
+          100,
+          116,
+          139
+        ],
+        "accent": [
+          56,
+          189,
+          248
+        ],
+        "accent_secondary": [
+          129,
+          140,
+          248
+        ],
+        "warning": [
+          251,
+          191,
+          36
+        ],
+        "danger": [
+          251,
+          113,
+          133
+        ],
+        "frame_style": "soft_card",
+        "bar_style": "smooth_solid",
+        "indicator_style": "pill_bar",
+        "corner_radius": 8.0,
+        "cell_gap": 6.0
+      }
+    }
+  ]
+}
