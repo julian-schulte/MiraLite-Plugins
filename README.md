@@ -22,6 +22,9 @@ MiraLite's **Widget Library** fetches [`registry.json`](registry.json) directly 
 | Theme | ID | Mode | Style |
 |-------|----|------|-------|
 | **Tech Noir** | `tech-noir` | Dark | Obsidian OLED, 1px corner reticles, segmented LED meters, phosphor mint |
+| **RYZONE Original** | `ryzone-original` | Dark | Official RYZONE Carbon Glassmorphism (`#00FE00`), animated hex GIF, traveling neon pulses, Chakra Petch clock |
+| **Liquid Metal** | `liquid-metal` | Dark | Brushed dark titanium-mercury cards, animated diagonal chrome sheen, Audiowide clock font |
+| **Bold Minimal** | `bold-minimal` | Dark | Extra-legible oversized Archivo Black typography, minimal whitespace, 20:1 contrast |
 | **Nordic Slate** | `nordic-slate` | Dark | Floating rounded Scandinavian slate cards, smooth bars, frost cyan |
 | **Amber Cockpit** | `amber-cockpit` | Dark | Zero-blue-light warm avionics amber, double bezels, vertical pill bars |
 | **Swiss Editorial** | `swiss-editorial` | Light | Daylight warm paper, deep ink, architectural top rules, vermilion thin rails |

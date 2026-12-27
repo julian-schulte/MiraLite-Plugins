@@ -1,0 +1,41 @@
+{
+  "id": "bold-minimal",
+  "name": "Bold Minimal",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Maximum-legibility minimalist layout with oversized chunky Archivo Black typography, tight whitespace and 20:1 pure white contrast.",
+  "i18n": {
+    "de": {
+      "name": "Bold Minimal (Extra Lesbar)",
+      "description": "Extra gut lesbares, minimalistisches Layout mit großer, fetter Archivo-Black-Schrift, wenig Weißraum und maximalem Kontrast."
+    }
+  },
+  "preview": "themes/bold-minimal/preview.png",
+  "theme_file": "themes/bold-minimal/theme.json",
+  "style": {
+    "void_bg": [4, 4, 4],
+    "panel_bg": [8, 8, 8, 255],
+    "grid_line": [40, 40, 40],
+    "tick_mark": [72, 72, 72],
+    "seg_off": [28, 28, 28],
+    "trace_bg": [10, 10, 10],
+    "text_primary": [255, 255, 255],
+    "text_secondary": [212, 212, 212],
+    "text_muted": [146, 146, 146],
+    "accent": [255, 230, 0],
+    "accent_secondary": [0, 229, 255],
+    "warning": [255, 149, 0],
+    "danger": [255, 59, 48],
+    "frame_style": "minimal_flat",
+    "bar_style": "smooth_solid",
+    "indicator_style": "square_led",
+    "corner_radius": 0.0,
+    "cell_gap": 0.0,
+    "clock_font": "bold_minimal",
+    "body_bold": true,
+    "font_scale": 1.22,
+    "padding_scale": 0.48,
+    "animation": "none"
+  }
+}

@@ -8,9 +8,19 @@ import sys
 from pathlib import Path
 
 VALID_ID = re.compile(r"^[a-z0-9_-]{1,64}$")
-FRAME_STYLES = {"reticle_hairline", "soft_card", "double_bezel", "brutalist_rule"}
+FRAME_STYLES = {
+    "reticle_hairline",
+    "soft_card",
+    "double_bezel",
+    "brutalist_rule",
+    "ryzone_hex",
+    "liquid_chrome",
+    "minimal_flat",
+}
 BAR_STYLES = {"segmented", "smooth_solid", "thin_rail"}
 INDICATOR_STYLES = {"square_led", "round_dot", "pill_bar"}
+CLOCK_FONTS = {"mono", "ryzone_display", "liquid_chrome", "bold_minimal"}
+THEME_ANIMATIONS = {"none", "ryzone_pulse", "liquid_sheen"}
 RGB_FIELDS = [
     "void_bg",
     "grid_line",
@@ -85,6 +95,10 @@ def validate_theme(theme_path: Path, registry_path: Path | None):
         if not is_safe_rel_path(pval):
             errors.append(f"Unsafe or missing relative path in '{pfield}': '{pval}'")
 
+    if data.get("background_gif") is not None:
+        if not is_safe_rel_path(data["background_gif"]):
+            errors.append(f"Unsafe relative path in 'background_gif': '{data['background_gif']}'")
+
     style = data.get("style")
     if not isinstance(style, dict):
         errors.append("Missing 'style' object")
@@ -111,6 +125,19 @@ def validate_theme(theme_path: Path, registry_path: Path | None):
     if not isinstance(cg, (int, float)) or not (0.0 <= cg <= 12.0):
         errors.append("style.cell_gap must be in 0.0..12.0")
 
+    if "clock_font" in style and style["clock_font"] not in CLOCK_FONTS:
+        errors.append(f"style.clock_font must be one of {sorted(CLOCK_FONTS)}")
+    if "animation" in style and style["animation"] not in THEME_ANIMATIONS:
+        errors.append(f"style.animation must be one of {sorted(THEME_ANIMATIONS)}")
+    if "body_bold" in style and not isinstance(style["body_bold"], bool):
+        errors.append("style.body_bold must be a boolean")
+    fs = style.get("font_scale", 1.0)
+    ps = style.get("padding_scale", 1.0)
+    if not isinstance(fs, (int, float)) or not (0.85 <= fs <= 1.35):
+        errors.append("style.font_scale must be in 0.85..1.35")
+    if not isinstance(ps, (int, float)) or not (0.42 <= ps <= 1.30):
+        errors.append("style.padding_scale must be in 0.42..1.30")
+
     if not errors:
         # Mode consistency with MiraLite's is_light() threshold (> 130.0)
         void = style["void_bg"]
@@ -124,8 +151,9 @@ def validate_theme(theme_path: Path, registry_path: Path | None):
             surface = void
         else:
             surface = blend_over(style["panel_bg"], void)
-            if style["panel_bg"][3] < 210:
-                warnings.append("panel_bg alpha < 210 may hurt legibility over custom wallpapers")
+            min_alpha = 180 if style["frame_style"] == "ryzone_hex" else 210
+            if style["panel_bg"][3] < min_alpha:
+                warnings.append(f"panel_bg alpha < {min_alpha} may hurt legibility over custom wallpapers")
 
         c_primary = contrast_ratio(style["text_primary"], surface)
         c_secondary = contrast_ratio(style["text_secondary"], surface)
@@ -151,6 +179,13 @@ def validate_theme(theme_path: Path, registry_path: Path | None):
             errors.append(f"Preview image missing: {preview_file}")
         elif preview_file.stat().st_size > 8 * 1024 * 1024:
             errors.append(f"Preview image exceeds 8 MiB limit: {preview_file}")
+
+        if data.get("background_gif"):
+            bg_file = registry_path.parent / data["background_gif"]
+            if not bg_file.is_file():
+                errors.append(f"Background GIF missing: {bg_file}")
+            elif bg_file.stat().st_size > 8 * 1024 * 1024:
+                errors.append(f"Background GIF exceeds 8 MiB limit: {bg_file}")
 
     return errors, warnings
 

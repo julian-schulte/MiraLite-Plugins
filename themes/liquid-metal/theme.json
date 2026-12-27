@@ -1,0 +1,41 @@
+{
+  "id": "liquid-metal",
+  "name": "Liquid Metal",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Sculpted dark titanium-mercury surfaces with animated diagonal chrome sheen, metallic rim bevels and futuristic Audiowide clock font.",
+  "i18n": {
+    "de": {
+      "name": "Liquid Metal",
+      "description": "Gebürstetes Flüssigmetall-Design mit animiertem Chrom-Lichtreflex, metallischen Kanten und futuristischer Audiowide-Uhrschrift."
+    }
+  },
+  "preview": "themes/liquid-metal/preview.png",
+  "theme_file": "themes/liquid-metal/theme.json",
+  "style": {
+    "void_bg": [7, 9, 12],
+    "panel_bg": [24, 29, 37, 246],
+    "grid_line": [118, 132, 152],
+    "tick_mark": [216, 228, 242],
+    "seg_off": [34, 41, 52],
+    "trace_bg": [14, 18, 24],
+    "text_primary": [246, 249, 252],
+    "text_secondary": [188, 200, 216],
+    "text_muted": [128, 142, 162],
+    "accent": [165, 216, 255],
+    "accent_secondary": [216, 226, 238],
+    "warning": [245, 194, 107],
+    "danger": [244, 106, 122],
+    "frame_style": "liquid_chrome",
+    "bar_style": "smooth_solid",
+    "indicator_style": "pill_bar",
+    "corner_radius": 12.0,
+    "cell_gap": 8.0,
+    "clock_font": "liquid_chrome",
+    "body_bold": false,
+    "font_scale": 1.0,
+    "padding_scale": 0.96,
+    "animation": "liquid_sheen"
+  }
+}

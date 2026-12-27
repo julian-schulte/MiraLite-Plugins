@@ -1,0 +1,42 @@
+{
+  "id": "ryzone-original",
+  "name": "RYZONE Original",
+  "author": "RYZONE",
+  "version": "1.0.0",
+  "mode": "dark",
+  "description": "Official RYZONE Carbon Glassmorphism with #00FE00 Neon Green, animated hexagon GIF backdrop, traveling neon pulses and bold geometric clock.",
+  "i18n": {
+    "de": {
+      "name": "RYZONE Original",
+      "description": "Originales RYZONE Carbon-Glassmorphismus-Theme in #00FE00 Neon-Grün mit animiertem Hexagon-GIF, Neon-Lauflichtern und markanter Uhr."
+    }
+  },
+  "preview": "themes/ryzone-original/preview.png",
+  "theme_file": "themes/ryzone-original/theme.json",
+  "background_gif": "themes/ryzone-original/background.gif",
+  "style": {
+    "void_bg": [16, 17, 16],
+    "panel_bg": [20, 23, 20, 208],
+    "grid_line": [38, 62, 38],
+    "tick_mark": [0, 254, 0],
+    "seg_off": [26, 34, 26],
+    "trace_bg": [13, 17, 13],
+    "text_primary": [255, 255, 255],
+    "text_secondary": [196, 202, 196],
+    "text_muted": [143, 152, 143],
+    "accent": [0, 254, 0],
+    "accent_secondary": [134, 239, 172],
+    "warning": [250, 204, 21],
+    "danger": [248, 68, 68],
+    "frame_style": "ryzone_hex",
+    "bar_style": "segmented",
+    "indicator_style": "square_led",
+    "corner_radius": 6.0,
+    "cell_gap": 6.0,
+    "clock_font": "ryzone_display",
+    "body_bold": false,
+    "font_scale": 1.04,
+    "padding_scale": 0.94,
+    "animation": "ryzone_pulse"
+  }
+}
