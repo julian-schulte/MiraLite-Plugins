@@ -1,6 +1,7 @@
 ---
 name: miralite-theme-creator
 description: Create, validate, preview, and package custom display themes for MiraLite (Mirabox D69 / D69SE USB-HID desk display) compatible with the MiraLite-Plugins registry. Use whenever the user asks to design a new MiraLite theme, customize D69 widget colors/frames/bars, author theme.json or themes.json entries, check contrast for a D69 OLED display, or prepare a theme Pull Request for MiraLite-Plugins.
+allowed-tools: read_file, write_file, edit_file, run_command
 ---
 
 # MiraLite Theme Creator
