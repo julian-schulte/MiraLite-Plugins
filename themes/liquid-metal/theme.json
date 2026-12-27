@@ -2,13 +2,13 @@
   "id": "liquid-metal",
   "name": "Liquid Metal",
   "author": "MiraLite",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "mode": "dark",
-  "description": "Sculpted dark titanium-mercury surfaces with animated diagonal chrome sheen, metallic rim bevels and futuristic Audiowide clock font.",
+  "description": "Sculpted dark titanium-mercury cards with diagonal brushed chrome sheen, metallic rim bevels and futuristic Audiowide clock typography.",
   "i18n": {
     "de": {
       "name": "Liquid Metal",
-      "description": "Gebürstetes Flüssigmetall-Design mit animiertem Chrom-Lichtreflex, metallischen Kanten und futuristischer Audiowide-Uhrschrift."
+      "description": "Gebürstetes Flüssigmetall-Design mit diagonalem Chrom-Lichtreflex, metallischen Kanten und futuristischer Audiowide-Uhrschrift."
     }
   },
   "preview": "themes/liquid-metal/preview.png",
@@ -36,6 +36,6 @@
     "body_bold": false,
     "font_scale": 1.0,
     "padding_scale": 0.96,
-    "animation": "liquid_sheen"
+    "animation": "none"
   }
 }

@@ -88,11 +88,9 @@ themes/<id>/
 | `id` | Strictly `^[a-z0-9_-]{1,64}$`. Any uppercase, space, `/` or `..` is rejected by MiraLite's security validator. |
 | `mode` vs `void_bg` | MiraLite classifies Light vs Dark via `0.2126*R + 0.7152*G + 0.0722*B > 130.0` on `void_bg`. Keep `mode` (`"dark"` / `"light"`) consistent with `void_bg` luminance. |
 | `panel_bg` (RGBA `[R,G,B,A]`) | `soft_card`, `double_bezel`, and `brutalist_rule` **always** paint `panel_bg` inside every non-image widget. `reticle_hairline` only paints `panel_bg` when a custom background image/GIF is active (otherwise `void_bg` shows through). |
-| `frame_style` | Exact enum values: `"reticle_hairline"`, `"soft_card"`, `"double_bezel"`, `"brutalist_rule"`, `"ryzone_hex"` (translucent carbon glass + pulsing L-brackets + top neon rail), `"liquid_chrome"` (brushed titanium gradient + animated diagonal chrome sheen), `"minimal_flat"` (zero-noise hairline dividers). |
-| `clock_font` (optional) | `"mono"` (default JetBrains Mono), `"ryzone_display"` (Chakra Petch Bold), `"liquid_chrome"` (Audiowide futuristic), `"bold_minimal"` (Archivo Black ultra-chunky). |
-| `animation` (optional) | `"none"` (default), `"ryzone_pulse"` (pulsing neon brackets & traveling rail comets), `"liquid_sheen"` (sweeping diagonal chrome reflection). |
+| `frame_style` | Exact enum values: `"reticle_hairline"`, `"soft_card"`, `"double_bezel"`, `"brutalist_rule"`, `"ryzone_hex"` (RYZONE CD `#1A1A1A` frosted glass + blueprint grid + subtle `#00FE00` rim-light), `"liquid_chrome"` (brushed titanium gradient + studio diagonal chrome sheen), `"minimal_flat"` (zero-noise hairline dividers). |
+| `clock_font` (optional) | `"mono"` (default JetBrains Mono), `"ryzone_display"` (Teko Bold condensed ALL-CAPS), `"liquid_chrome"` (Audiowide futuristic), `"bold_minimal"` (Archivo Black ultra-chunky). |
 | `body_bold`, `font_scale`, `padding_scale` (optional) | `body_bold: bool`, `font_scale: 0.85..=1.35`, `padding_scale: 0.42..=1.30` for high-legibility / dense layouts. |
-| `background_gif` (optional) | Relative path to a bundled animated GIF (`themes/<id>/background.gif`, max `8 MiB`) auto-installed & auto-applied when the theme is active (unless the user picks a custom wallpaper). |
 | `tick_mark` | In `reticle_hairline`: 8px corner reticles + idle carousel ticks. In `double_bezel`: inner 3px inset hairline (at alpha 110). In **`brutalist_rule`**: **3px bold top accent rule across every widget**—use strong ink/accent here, not pale gray! |
 | `bar_style` | Exact enum values: `"segmented"` (discrete LED blocks), `"smooth_solid"` (rounded pill bars), `"thin_rail"` (4px editorial rail with vertical end-tick). |
 | `indicator_style` | Exact enum values: `"square_led"`, `"round_dot"`, `"pill_bar"`. |
