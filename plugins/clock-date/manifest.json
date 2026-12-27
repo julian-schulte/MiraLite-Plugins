@@ -1,0 +1,44 @@
+{
+  "id": "clock-date",
+  "name": "Clock & Date",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "core",
+  "builtin_widget_kind": "clock",
+  "optional": false,
+  "tags": [
+    "clock",
+    "time",
+    "date",
+    "core"
+  ],
+  "short_description": "High-contrast local time with optional seconds and localized weekday/date.",
+  "full_description": "Precision digital desk clock designed for effortless distance readability on the D69 panel.\n\nIncluded features:\n- Crisp tabular monospace numerals that never jitter as seconds tick\n- Toggleable :SS seconds readout directly in the Display Editor inspector\n- Automatic localized weekday and date formatting (English & German)\n- Scales cleanly from compact 3×1 grid cells up to full-width hero clocks",
+  "i18n": {
+    "de": {
+      "name": "Uhrzeit & Datum",
+      "short_description": "Kontrastreiche lokale Uhrzeit mit optionalen Sekunden und Wochentag/Datum.",
+      "full_description": "Präzise Digitaluhr mit hoher Fernlesbarkeit für das D69-Schreibtischdisplay.\n\nEnthaltene Funktionen:\n- Ruhige Monospace-Ziffern ohne Springen beim Sekundentakt\n- Sekundenanzeige (:SS) direkt im Widget-Inspektor umschaltbar\n- Automatisch übersetzter Wochentag und Datumsformat (Deutsch & Englisch)\n- Skaliert sauber von kompakten 3×1-Kacheln bis zur großen Fokus-Uhr"
+    }
+  },
+  "icon": "plugins/clock-date/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/clock-date/screenshots/01-clock-weather.png",
+      "caption": "Clock & Weather hero layout (1280×480)",
+      "caption_de": "Uhr & Wetter Fokus-Ansicht (1280×480)"
+    },
+    {
+      "path": "plugins/clock-date/screenshots/02-overview.png",
+      "caption": "Compact clock cell inside Overview",
+      "caption_de": "Kompakte Uhr-Kachel in der Übersicht"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/clock-date/manifest.json",
+      "target": "manifest.json"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/clock-date"
+}

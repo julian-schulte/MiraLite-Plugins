@@ -1,0 +1,45 @@
+{
+  "id": "weather-openmeteo",
+  "name": "Weather (Open-Meteo)",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "core",
+  "builtin_widget_kind": "weather",
+  "optional": false,
+  "tags": [
+    "weather",
+    "forecast",
+    "open-meteo",
+    "no-api-key",
+    "core"
+  ],
+  "short_description": "Live temperature, humidity, wind speed & conditions — zero API key needed.",
+  "full_description": "Fetches real-time local weather directly from Open-Meteo geocoding and forecast endpoints without requiring any account or API key.\n\nIncluded features:\n- Current temperature in °C with localized weather condition label\n- Relative humidity (%) and wind speed (km/h)\n- City search with automatic coordinate lookup right from the Widget Inspector\n- Lightweight periodic refresh with graceful offline handling",
+  "i18n": {
+    "de": {
+      "name": "Wetter (Open-Meteo)",
+      "short_description": "Aktuelle Temperatur, Luftfeuchtigkeit, Wind & Wetterlage — ohne API-Key.",
+      "full_description": "Ruft Live-Wetterdaten direkt über Open-Meteo Geocoding & Forecast ab — ganz ohne Konto oder API-Schlüssel.\n\nEnthaltene Funktionen:\n- Aktuelle Temperatur in °C inkl. übersetzter Wetterlage\n- Relative Luftfeuchtigkeit (%) und Windgeschwindigkeit (km/h)\n- Stadtsuche mit automatischer Koordinaten-Auflösung direkt im Widget-Inspektor\n- Ressourcenschonendes Aktualisierungsintervall mit stabilem Offline-Fallback"
+    }
+  },
+  "icon": "plugins/weather-openmeteo/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/weather-openmeteo/screenshots/01-clock-weather.png",
+      "caption": "Weather telemetry alongside the large clock",
+      "caption_de": "Wetter-Telemetrie neben der großen Uhr"
+    },
+    {
+      "path": "plugins/weather-openmeteo/screenshots/02-overview.png",
+      "caption": "Weather card inside the Overview dashboard",
+      "caption_de": "Wetter-Kachel im Übersichts-Dashboard"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/weather-openmeteo/manifest.json",
+      "target": "manifest.json"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/weather-openmeteo"
+}

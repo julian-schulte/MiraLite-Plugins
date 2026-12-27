@@ -1,0 +1,8 @@
+## Interface: 16001, 11509, 20506, 120107
+## Title: MiraD69Bridge
+## Notes: Exports live character telemetry (gold, bags, durability, item level, mail, zone) to the mirad69 D69SE hardware display.
+## Author: mirad69
+## Version: 1.0.0
+## SavedVariables: MiraD69DB
+
+MiraD69Bridge.lua

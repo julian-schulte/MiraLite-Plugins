@@ -1,0 +1,54 @@
+{
+  "id": "wow-forever",
+  "name": "WoW Forever Bridge",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "gaming",
+  "builtin_widget_kind": "wow",
+  "optional": true,
+  "tags": [
+    "wow",
+    "classic",
+    "forever",
+    "addon",
+    "telemetry",
+    "gold"
+  ],
+  "short_description": "Live gold, session delta, free bags, durability & mail via ToS-safe addon.",
+  "full_description": "Displays live World of Warcraft (Classic / Forever) character telemetry on your D69 display using the included 100% ToS-safe MiraD69Bridge addon.\n\nIncluded features:\n- Gold balance with automatic session profit/loss delta and new-mail alerts\n- Free bag slots, gear durability percentage, item level, zone & character header\n- Hybrid readout: SavedVariables sync plus optional CRC-16-verified 36-block top-left pixel bridge for instant updates\n- Downloads the ready-to-copy MiraD69Bridge Lua addon directly into your local MiraLite plugins folder\n\nSetup: Copy the downloaded addon/MiraD69Bridge folder into your WoW Interface/AddOns directory and select SavedVariables in Settings.",
+  "i18n": {
+    "de": {
+      "name": "WoW Forever Bridge",
+      "short_description": "Live-Gold, Session-Bilanz, freie Taschen, Haltbarkeit & Post via ToS-sicherem Addon.",
+      "full_description": "Zeigt Live-Charakterdaten aus World of Warcraft (Classic / Forever) über das mitgelieferte, 100 % ToS-sichere MiraD69Bridge-Addon auf dem D69-Display an.\n\nEnthaltene Funktionen:\n- Goldbestand mit automatischer Session-Bilanz und Post-Benachrichtigung\n- Freie Taschenplätze, Ausrüstungs-Haltbarkeit, Item-Level, Zone & Charakter-Header\n- Hybrid-Übertragung: SavedVariables plus optionale CRC-16-geprüfte 36-Block-Pixel-Bridge oben links\n- Lädt das komplette MiraD69Bridge-Addon direkt in deinen lokalen MiraLite-Plugin-Ordner herunter\n\nEinrichtung: Den heruntergeladenen Ordner addon/MiraD69Bridge nach WoW/Interface/AddOns kopieren und die SavedVariables-Datei in den Einstellungen wählen."
+    }
+  },
+  "icon": "plugins/wow-forever/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/wow-forever/screenshots/01-wow-dashboard.png",
+      "caption": "Full-width WoW Forever telemetry dashboard (1280×480)",
+      "caption_de": "Vollbild-WoW-Forever-Dashboard (1280×480)"
+    },
+    {
+      "path": "plugins/wow-forever/screenshots/02-wow-overview.png",
+      "caption": "Compatible with multi-page carousel & custom grids",
+      "caption_de": "Kompatibel mit Karussell und eigenen Layouts"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/wow-forever/manifest.json",
+      "target": "manifest.json"
+    },
+    {
+      "source": "plugins/wow-forever/addon/MiraD69Bridge/MiraD69Bridge.lua",
+      "target": "addon/MiraD69Bridge/MiraD69Bridge.lua"
+    },
+    {
+      "source": "plugins/wow-forever/addon/MiraD69Bridge/MiraD69Bridge.toc",
+      "target": "addon/MiraD69Bridge/MiraD69Bridge.toc"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/wow-forever"
+}

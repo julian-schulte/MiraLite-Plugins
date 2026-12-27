@@ -1,0 +1,45 @@
+{
+  "id": "image-gif",
+  "name": "Image / GIF",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "media",
+  "builtin_widget_kind": "image",
+  "optional": false,
+  "tags": [
+    "image",
+    "gif",
+    "animation",
+    "custom",
+    "photo"
+  ],
+  "short_description": "Display static artwork, photos, or animated GIFs inside any grid slot.",
+  "full_description": "Turn any slot in your custom D69 dashboard into a crisp artwork frame, status graphic, or looping animated GIF.\n\nIncluded features:\n- Supports PNG, JPEG, WebP, BMP, and multi-frame animated GIFs (up to 120 frames)\n- Switch between Fill (Cover) and Fit (Contain) scaling modes per widget instance\n- Place multiple independent Image/GIF widgets on any custom page\n- Real-time frame playback synced to your display FPS setting",
+  "i18n": {
+    "de": {
+      "name": "Bild / GIF",
+      "short_description": "Zeigt statische Bilder, Grafiken oder animierte GIFs in beliebiger Rastergröße.",
+      "full_description": "Verwandelt jeden beliebigen Bereich deiner eigenen D69-Seiten in einen Bilderrahmen oder ein animiertes GIF-Widget.\n\nEnthaltene Funktionen:\n- Unterstützt PNG, JPEG, WebP, BMP sowie animierte GIFs (bis zu 120 Frames)\n- Wahlweise Ausfüllen (Cover) oder Einpassen (Contain) pro Widget\n- Mehrere unabhängige Bild-/GIF-Widgets auf eigenen Seiten kombinierbar\n- Flüssige Frame-Wiedergabe synchron zur eingestellten Display-FPS"
+    }
+  },
+  "icon": "plugins/image-gif/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/image-gif/screenshots/01-image-custom.png",
+      "caption": "Custom dashboard page combining Clock, Weather & Image/GIF",
+      "caption_de": "Eigene Seite mit Uhr, Wetter & Bild/GIF-Widget"
+    },
+    {
+      "path": "plugins/image-gif/screenshots/02-overview.png",
+      "caption": "Blends seamlessly with MiraLite's 12×4 grid editor",
+      "caption_de": "Nahtlos integrierbar im 12×4-Display-Editor"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/image-gif/manifest.json",
+      "target": "manifest.json"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/image-gif"
+}

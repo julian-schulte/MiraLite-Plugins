@@ -1,0 +1,46 @@
+{
+  "id": "sysmon-telemetry",
+  "name": "System Monitor",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "core",
+  "builtin_widget_kind": "sysmon",
+  "optional": false,
+  "tags": [
+    "cpu",
+    "ram",
+    "gpu",
+    "network",
+    "telemetry",
+    "core"
+  ],
+  "short_description": "Live CPU load & history trace, RAM, network throughput & NVIDIA GPU.",
+  "full_description": "Real-time hardware telemetry widget built for low overhead on Windows and macOS.\n\nIncluded features:\n- CPU usage percentage with live phosphor-mint oscilloscope history trace\n- RAM usage bar (used / total GB) and CPU temperature readout\n- Live network download & upload throughput\n- Optional silent NVIDIA GPU load & temperature polling via nvidia-smi",
+  "i18n": {
+    "de": {
+      "name": "System-Monitor",
+      "short_description": "Live-CPU-Last & Verlaufskurve, RAM, Netzwerk-Durchsatz & NVIDIA-GPU.",
+      "full_description": "Echtzeit-Hardware-Telemetrie mit minimaler Systemlast für Windows und macOS.\n\nEnthaltene Funktionen:\n- CPU-Auslastung mit Live-Verlaufskurve im Oszilloskop-Stil\n- RAM-Belegung (genutzt / gesamt in GB) und CPU-Temperatur\n- Aktuelle Netzwerk-Download- und Upload-Rate\n- Optionale, unsichtbare NVIDIA-GPU-Auslastung & Temperatur via nvidia-smi"
+    }
+  },
+  "icon": "plugins/sysmon-telemetry/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/sysmon-telemetry/screenshots/01-sysmon-focus.png",
+      "caption": "Full-screen System Monitor with live CPU trace",
+      "caption_de": "Vollbild-System-Monitor mit CPU-Verlaufskurve"
+    },
+    {
+      "path": "plugins/sysmon-telemetry/screenshots/02-overview.png",
+      "caption": "System Monitor embedded in Overview",
+      "caption_de": "System-Monitor eingebettet in der Übersicht"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/sysmon-telemetry/manifest.json",
+      "target": "manifest.json"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/sysmon-telemetry"
+}

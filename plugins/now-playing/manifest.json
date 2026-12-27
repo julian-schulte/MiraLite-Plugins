@@ -1,0 +1,45 @@
+{
+  "id": "now-playing",
+  "name": "Now Playing",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "media",
+  "builtin_widget_kind": "media",
+  "optional": false,
+  "tags": [
+    "media",
+    "spotify",
+    "music",
+    "smtc",
+    "audio"
+  ],
+  "short_description": "Current track title, artist & playback state from Windows SMTC or macOS.",
+  "full_description": "Reads active media sessions directly from your OS without needing Spotify API tokens or browser extensions.\n\nIncluded features:\n- Live track title, artist, and playing/paused status indicator\n- Supports Windows System Media Transport Controls (Spotify, YouTube, browser players)\n- Native macOS AppleScript support for Spotify and Apple Music\n- Switch between compact single-line ticker bar and full-height hero card",
+  "i18n": {
+    "de": {
+      "name": "Medienwiedergabe",
+      "short_description": "Aktueller Titel, Interpret & Wiedergabestatus über Windows SMTC oder macOS.",
+      "full_description": "Liest aktive Medienwiedergaben direkt vom Betriebssystem — ganz ohne Spotify-API-Tokens oder Browser-Erweiterungen.\n\nEnthaltene Funktionen:\n- Aktueller Songtitel, Interpret und Live-Status (Läuft / Pausiert)\n- Unterstützt Windows SMTC (Spotify, YouTube, Browser-Player u. v. m.)\n- Native macOS-Unterstützung für Spotify und Apple Music\n- Umschaltbar zwischen kompakter Ticker-Leiste und großer Fokus-Kachel"
+    }
+  },
+  "icon": "plugins/now-playing/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/now-playing/screenshots/01-media-focus.png",
+      "caption": "Full-screen Now Playing hero card (1280×480)",
+      "caption_de": "Vollbild-Medienwiedergabe (1280×480)"
+    },
+    {
+      "path": "plugins/now-playing/screenshots/02-overview.png",
+      "caption": "Compact Now Playing ticker bar inside Overview",
+      "caption_de": "Kompakte Medien-Leiste in der Übersicht"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/now-playing/manifest.json",
+      "target": "manifest.json"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/now-playing"
+}

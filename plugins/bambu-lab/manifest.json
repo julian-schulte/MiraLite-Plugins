@@ -1,0 +1,46 @@
+{
+  "id": "bambu-lab",
+  "name": "Bambu Lab",
+  "author": "MiraLite",
+  "version": "1.0.0",
+  "category": "hardware",
+  "builtin_widget_kind": "bambulab",
+  "optional": true,
+  "tags": [
+    "3d-printing",
+    "mqtt",
+    "lan",
+    "x2d",
+    "h2d",
+    "ams"
+  ],
+  "short_description": "Local LAN print telemetry over MQTT/TLS — dual extruder, AMS, layers & ETA.",
+  "full_description": "Connects directly to your Bambu Lab printer (X2D, H2D, X1C, P1S, A1) over local LAN MQTT/TLS on port 8883 — no cloud account or external relay required.\n\nIncluded features:\n- Live print progress percentage, active subtask name, layer counter, and remaining ETA\n- Dual-extruder nozzle temperatures, heated bed, and chamber telemetry\n- Active AMS slot readout and printer status badges (Printing, Paused, Done, Error)\n- Dedicated full-screen Bambu Lab page plus resizable grid widget for custom dashboards\n\nSetup: Enable LAN Only Mode on your printer and enter IP, Serial Number, and LAN Access Code in MiraLite Settings.",
+  "i18n": {
+    "de": {
+      "name": "Bambu Lab",
+      "short_description": "Lokaler LAN-Druckstatus über MQTT/TLS — Dual-Extruder, AMS, Layer & Restzeit.",
+      "full_description": "Verbindet sich direkt im lokalen Netzwerk per MQTT/TLS (Port 8883) mit deinem Bambu-Lab-Drucker (X2D, H2D, X1C, P1S, A1) — ganz ohne Cloud-Konto oder externe Server.\n\nEnthaltene Funktionen:\n- Live-Druckfortschritt in Prozent, Dateiname, Layer-Zähler und verbleibende Restzeit\n- Dual-Extruder-Düsentemperaturen, Heizbett- und Kammer-Telemetrie\n- Aktiver AMS-Slot und klare Status-Badges (Druckt, Pausiert, Fertig, Fehler)\n- Eigene Vollbild-Ansicht sowie frei skalierbares Widget im Display-Editor\n\nEinrichtung: LAN-Modus am Drucker aktivieren und IP, Seriennummer sowie LAN Access Code in den MiraLite-Einstellungen hinterlegen."
+    }
+  },
+  "icon": "plugins/bambu-lab/icon.png",
+  "screenshots": [
+    {
+      "path": "plugins/bambu-lab/screenshots/01-bambu-focus.png",
+      "caption": "Dedicated Bambu Lab dashboard view (1280×480)",
+      "caption_de": "Dedizierte Bambu-Lab-Ansicht (1280×480)"
+    },
+    {
+      "path": "plugins/bambu-lab/screenshots/02-bambu-overview.png",
+      "caption": "Bambu Lab card embedded in the Overview layout",
+      "caption_de": "Bambu-Lab-Kachel im Übersichts-Layout"
+    }
+  ],
+  "files": [
+    {
+      "source": "plugins/bambu-lab/manifest.json",
+      "target": "manifest.json"
+    }
+  ],
+  "homepage": "https://github.com/julian-schulte/MiraLite-Plugins/tree/main/plugins/bambu-lab"
+}
